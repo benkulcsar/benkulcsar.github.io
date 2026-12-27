@@ -1,89 +1,53 @@
 ---
 title: "Projects"
 date: 2025-08-03
+lastmod: 2026-12-28
 draft: false
 layout: "terms"
-description: "Projects - {{ .Site.Title }}"
+description: "Screenshots and stories from hobby projects."
 url: "/projects.html"
 ---
 
-## Projects
+Over the years, I’ve built several hobby projects to learn something new or simply have fun.
 
-### Chippy Shippyson (2026)
+In December 2026, I decided to retire them and make their repositories private.
 
-[Check out the Page](https://benkulcsar.github.io/chippy.html)
+Some of these projects had been running reliably for years with very little maintenance. However, the ongoing security responsibilities and potential for unexpectedly high cloud bills increasingly outweighed the benefits of keeping them publicly available.
 
-A mobile game where you take control of Chippy Shippyson, the cute pirate kitten on a quest for treasure! Dash through indoor hideouts and outdoor adventures to help Chippy get home!
+At the same time, agentic coding has significantly reduced the time and effort needed to build projects like these. I’d rather spend my spare time experimenting with new ideas.
 
-{{< figure
-    src="/images/chippy_v99_v2_final.png"
->}}
-
-<br />
-
-### Penguify (2025)
-
-[Repo](https://github.com/benkulcsar/penguify)
-
-[Check out the Page](https://benkulcsar.github.io/penguify.html)
-
-From WIP to RIP: as of 18 November 2025, the party is over. The free image generation model in the Gemini API has been discontinued.
-
-Illustrates Hacker News with penguins 🐧 
-
-{{< figure
-    src="/images/penguify.png"
-    width="821"
->}}
-
-<br />
-
-### Llamachat (2025)
-
-[Repo](https://github.com/benkulcsar/llamachat)
-
-Simulated chat between two users roleplayed by Gemma 3 4B Q4_0 using Ollama. Different scenarios can be configured in a YAML file.
-
-The model performs surprisingly well on an older Intel i5 CPU without a GPU.
-
-{{< figure
-    src="/images/llamachat.gif"
->}}
-
-<br />
+I’ve kept a few screenshots here.
 
 ### Newswatch (2020)
 
-[Code](https://github.com/benkulcsar/newswatch) 
-[newswatch.live](https://newswatch.live)
+I was curious about how the language of the news changes over time, so I built a serverless data pipeline that collected headlines from major UK and US news websites and visualised changes in word frequencies.
 
-Real-time Word Frequencies in 🇬🇧 and 🇺🇸 News 
+{{< gallery "newswatch" >}}
 
-Newswatch collects data from leading UK and US news websites' front pages and creates visualisations to track word frequency changes over time, providing insights into current news trends and topics.
+### Reddit Metrics (2022)
 
-{{< figure
-    src="/images/newswatch_line.png"
-    width="822"
->}}
+A small project tracking historical upvote ratios across subreddits. I wanted to see how much Reddit communities differed in their enthusiasm for the upvote button.
 
+{{< gallery "reddit-metrics" >}}
 
-{{< figure
-    src="/images/newswatch_tree.png"
-    width="837"
->}}
+### Penguify (2025)
 
-<br />
+What if the front page of Hacker News was illustrated entirely with penguins?
 
-### Reddit Metrics (2022) - unmaintained 🌇
+Every day, Penguify used Google's Gemini API to generate penguin-themed illustrations for the top nine stories. The party was over when the free image generation model was discontinued. 🐧
 
-[Code](https://github.com/benkulcsar/reddit-metrics)
-[Dashboard](https://lookerstudio.google.com/reporting/865759fa-0b1a-4bee-8b67-89cb2ed0d2f0)
+{{< gallery "penguify" >}}
 
-Live and historical upvote ratios of subreddits.
+### Llamachat (2025)
 
-🐢 You need patience for this one because I stopped maintaining it and the data lives in GCP Cloud Storage buckets.
+A simulated conversation between two characters played by the same locally running language model, with scenarios configured in YAML.
 
-{{< figure
-    src="/images/reddit.png"
-    width="1000"
->}}
+I was pleasantly surprised by how well Gemma 3 4B performed on an ageing Intel i5 without a GPU.
+
+{{< gallery "llamachat" >}}
+
+### Chippy Shippyson (2026)
+
+A mobile game about a pirate kitten on a quest for treasure. Built with Expo and published on the App Store.
+
+{{< gallery "chippy" >}}

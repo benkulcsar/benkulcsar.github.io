@@ -1,5 +1,4 @@
 {{ define "main" }}
-<link rel="stylesheet" href="{{ "css/custom.css" | relURL }}">
     <div class="flex flex-col h-[calc(100dvh)]">
       {{ partial "header.html" . }}
       <div class="flex flex-col justify-center items-center gap-4 flex-grow">
@@ -16,7 +15,7 @@
                 Ben Kulcsar
               </a>
             </h1>
-            <p>Data Engineer</p>
+            <p>{{ site.Params.role }}</p>
           </div>
           <!-- Navigation for Big Screens -->
           <div>

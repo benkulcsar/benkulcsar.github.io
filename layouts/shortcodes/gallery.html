@@ -1,0 +1,18 @@
+{{- $project := .Get 0 -}}
+{{- $images := resources.Match (printf "projects/%s/*.{jpg,jpeg,png,webp,gif}" $project) -}}
+{{- with $images }}
+<div class="project-gallery">
+  {{- range sort . "Name" }}
+    {{- /* Resizing the optimised Llamachat GIF greatly increases its file size. */ -}}
+    {{- $thumb := . -}}
+    {{- if ne .MediaType.SubType "gif" -}}
+      {{- $thumb = .Fill "224x224 Center webp q85" -}}
+    {{- end -}}
+    {{- $name := path.BaseName .Name | replaceRE "^[0-9]+-" "" | replaceRE "[-_]+" " " -}}
+    <a href="{{ .RelPermalink }}">
+      <img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}"
+           alt="{{ humanize $project }}: {{ $name }}" loading="lazy">
+    </a>
+  {{- end }}
+</div>
+{{- end }}
