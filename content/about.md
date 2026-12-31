@@ -25,9 +25,11 @@ Recently, I've been focusing on ingesting, transforming and serving high volumes
 
 At RevenueCat, my focus has shifted towards real-time, customer-facing analytics and data products.
 
-I build data platforms that process and serve thousands of events per second, and data products that programmatically optimise monetisation to help developers make more money.
+I get to talk to customers, understand what they care about, and build and scale new products and features. 
 
-I’ve also got to work with several new technologies. ClickHouse is my favourite so far.
+I find it super interesting to work on both ends of the spectrum, from building data platforms that handle tens of thousands of events per second to building products that automatically optimise monetisation to help developers make more money.
+
+I’ve also had the chance to work with several new technologies. ClickHouse is my favourite so far.
 
 <br />
 
